@@ -1,0 +1,11 @@
+Cluster	Size	PD_count	HC_count	PD_pct	HC_pct	Enrichment	OddsRatio	P_value
+0	1281	724	557	56.5183450429352	43.48165495706479	Mixed	0.6499102333931778	0.73941360710477
+1	1	0	1	0.0	100.0	HC-enriched	0.0	0.4341085271317829
+2	1	0	1	0.0	100.0	HC-enriched	0.0	0.4341085271317829
+3	1	1	0	100.0	0.0	PD-enriched	inf	1.0
+4	1	1	0	100.0	0.0	PD-enriched	inf	1.0
+5	1	0	1	0.0	100.0	HC-enriched	0.0	0.4341085271317829
+6	1	1	0	100.0	0.0	PD-enriched	inf	1.0
+7	1	1	0	100.0	0.0	PD-enriched	inf	1.0
+8	1	1	0	100.0	0.0	PD-enriched	inf	1.0
+9	1	1	0	100.0	0.0	PD-enriched	inf	1.0
